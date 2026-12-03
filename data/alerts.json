@@ -1,5 +1,21 @@
 [
   {
+    "id": "fsis-029-2026",
+    "source": "USDA FSIS",
+    "official": true,
+    "category": "food",
+    "severity": "critical",
+    "date": "2026-12-02",
+    "headline": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+    "affected": "• 5oz (142g) pouches of BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth and expiration dates of 10DEC2027, 19MAY2028, 22JUN2028, 22JUL2028, and 23JUL2028 on the product. ,• 5oz (142g) pouches of BRUSHY CREEK Chicken Vienna Sausage in Chicken Broth and an expiration date listed as 11DEC2027…",
+    "why": "Import Violation (FSIS Class I.) WASHINGTON, Dec. 02, 2026 – Century Packing Corp, a firm in Las Piedras, Puerto Rico, is recalling approximately 184,175&nbsp;pounds of chicken vienna sausage in chicken broth because it contains chicken powder that was…",
+    "action": "Do not consume. Discard or return to the place of purchase. Check establishment number and dates in the official FSIS notice.",
+    "url": "https://www.fsis.usda.govhttp://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+    "units": "",
+    "injuries": "",
+    "remedy": "Discard or return"
+  },
+  {
     "id": "cpsc-27104",
     "source": "CPSC",
     "official": true,
