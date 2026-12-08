@@ -1,5 +1,5 @@
 {
-  "sweptAt": "2026-12-07T07:59:33.969Z",
+  "sweptAt": "2026-12-08T01:55:38.184Z",
   "sources": {
     "CPSC": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "USDA FSIS": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "NHTSA": {
       "ok": false,
