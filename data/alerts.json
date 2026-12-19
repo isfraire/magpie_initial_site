@@ -1282,7 +1282,23 @@
     "recallNumber": "D-0175-2027"
   },
   {
-    "id": "fsis-PHA-120222025-001",
+    "id": "fsis-PHA-12182026-001",
+    "source": "USDA FSIS",
+    "official": true,
+    "category": "food",
+    "severity": "advisory",
+    "date": "2026-12-18",
+    "headline": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
+    "affected": "16-oz. Sealed trays of refrigerated “Trader Joe’s Traditional Meatloaf in a Classic Tomato Sauce” with “USE BY” dates of 11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. · States: Arizona,Arkansas,Colorado,Kansas,Louisiana,Ne…",
+    "why": "Misbranding,Unreported Allergens (FSIS Public Health Alert.) WASHINGTON, Dec. 18, 2026 – &nbsp;The U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE)&nbsp;meatloaf products due to misbranding and an u…",
+    "action": "Do not consume. Discard or return to the place of purchase. Check establishment number and dates in the official FSIS notice.",
+    "url": "https://www.fsis.usda.govhttp://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
+    "units": "",
+    "injuries": "",
+    "remedy": "Discard or return"
+  },
+  {
+    "id": "fsis-PHA-120222026-001",
     "source": "USDA FSIS",
     "official": true,
     "category": "food",
