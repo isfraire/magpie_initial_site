@@ -1,5 +1,21 @@
 [
   {
+    "id": "fsis-030-2026",
+    "source": "USDA FSIS",
+    "official": true,
+    "category": "food",
+    "severity": "critical",
+    "date": "2026-12-24",
+    "headline": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+    "affected": "• 31-oz. cardboard box packages containing “CHICAGO’s Home Run Inn PREMIUM PIZZERIA SAUSAGE &amp; UNCURED PEPPERONI CLASSIC PIZZA” with UPC “0-31205-05100-9,” lot code “1ABB,” best by date “MAY 05 2027,” and all time stamps printed on the side of the packagi · States: Colorado,Illinois,Minnesota,No…",
+    "why": "Product Contamination (FSIS Class I.) WASHINGTON, Dec. 24, 2026 – Woodridge 31 Copacking Company LLC, doing business as Home Run Inn Pizza, a Woodridge, Ill., establishment, is recalling approximately 55,103 pounds of a&nbsp;frozen, not ready-to-eat (NRTE)…",
+    "action": "Do not consume. Discard or return to the place of purchase. Check establishment number and dates in the official FSIS notice.",
+    "url": "https://www.fsis.usda.govhttp://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+    "units": "",
+    "injuries": "",
+    "remedy": "Discard or return"
+  },
+  {
     "id": "cpsc-27137",
     "source": "CPSC",
     "official": true,
